@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+proxies.txt
+accounts.csv
+batch_accounts.json
+.current_custom_email.txt
+artifacts/
+.DS_Store

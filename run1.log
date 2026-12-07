@@ -1,0 +1,47 @@
+[02:57:19] Launching CloakBrowser on port 9222...
+[02:57:19] Waiting for browser CDP endpoint...
+[02:57:20] CDP ready! Starting muse_bot.py --one...
+[*] Inbox ready : museloqkvfssis@euploading.com
+[*] Inbox password: pVErw8QelZqd9lGf
+[*] Ledger      : /tmp/muse-ai-automation/accounts.csv
+[   4.2s] connecting over CDP at http://127.0.0.1:9222
+[   5.5s] waiting for the signup form to hydrate...
+[   8.7s] typing email: museloqkvfssis@euploading.com
+[  10.4s] field accepted (value='museloqkvfssis@euploading.com')
+[  10.4s] clicking Continue
+[  12.0s] OTP screen reached
+[  17.6s] OTP received: 890109
+[  17.7s] entering OTP 890109
+[  18.0s] clicking Confirm
+[  19.0s] OTP accepted, moved on
+[  19.0s] TEST MODE: no card - continuing without card, will stop at card screen
+[  19.0s] continuing at https://muse.ai/
+[  19.0s] screen: birthday
+[  21.6s] birthday May 5, 1995 (age 31)
+[  21.6s]   filling name: Casey Williams
+[  23.9s] [API REQ] https://muse.ai/api/auth/native/register-completion -> {"date_of_birth":"1995-05-05","first_name":"Casey","last_name":"Williams","tos_content_version":"ntm_create_account:default_v1_meta_account_v3+docs_v2","remember_device":true}
+[  23.9s] birthday submitted
+[  24.5s] [API RESP 403] https://muse.ai/api/auth/native/register-completion -> {"type":"registrationBlocked","title":"Registration Blocked","detail":"Something went wrong. Please try again later.","status":403}
+[  40.9s]   birthday form still present, retrying...
+[  42.4s] birthday May 5, 1995 (age 31)
+[  42.4s]   filling name: Riley Miller
+[  73.7s] birthday submitted
+[  79.0s] screen: disclosure
+[  79.0s] accepting the disclosure
+[  87.9s] accepting the disclosure
+[  96.8s] accepting the disclosure
+[ 105.8s] accepting the disclosure
+[ 114.9s] accepting the disclosure
+[ 124.1s] accepting the disclosure
+[ 133.3s] accepting the disclosure
+[ 142.6s] accepting the disclosure
+[ 151.2s] accepting the disclosure
+[ 160.7s] accepting the disclosure
+[ 170.1s] accepting the disclosure
+[ 179.3s] accepting the disclosure
+[ 188.1s] accepting the disclosure
+[ 197.1s] accepting the disclosure
+[ 205.8s] accepting the disclosure
+[ 214.7s] accepting the disclosure
+[ 223.4s] accepting the disclosure
+[ 233.0s] accepting the disclosure

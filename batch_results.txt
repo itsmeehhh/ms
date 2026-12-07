@@ -1,0 +1,31 @@
+worker | proxy | country | otp | register | redeem(QY04DE) | notes
+w1 | socks4://193.158.12.140:4153 | Germany | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+w1 | socks4://188.191.18.66:1080 | Russia | otp=no | register=UNKNOWN | redeem=not-reached (QY04DE) | exit=0
+w1 | socks4://202.40.179.18:4145 | Bangladesh | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+w1 | socks4://123.231.230.58:31196 | Indonesia | otp=no | register=UNKNOWN | redeem=not-reached (QY04DE) | exit=0
+w1 | socks4://123.231.230.58:31196 | Indonesia | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+# WORKER w1 DONE
+w2 | socks4://185.32.4.126:4153 | Poland | otp=no | register=UNKNOWN | redeem=not-reached (QY04DE) | exit=0
+w2 | socks4://37.52.13.164:5678 | Ukraine | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+w2 | socks4://111.68.31.134:40385 | Indonesia | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+w2 | socks4://76.26.114.253:39593 | United States | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+w2 | socks4://187.19.127.246:8011 | Brazil | otp=no | register=UNKNOWN | redeem=not-reached (QY04DE) | exit=0
+# WORKER w2 DONE
+w3 | socks4://176.235.182.90:1080 | Türkiye | otp=no | register=UNKNOWN | redeem=not-reached (QY04DE) | exit=0
+w3 | socks4://96.36.50.99:39593 | United States | otp=no | register=UNKNOWN | redeem=not-reached (QY04DE) | exit=0
+w3 | socks4://103.102.142.98:4145 | Indonesia | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+w3 | socks4://190.57.131.158:1080 | Ecuador | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+w3 | socks4://202.70.80.153:5678 | Nepal | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+# WORKER w3 DONE
+w4 | socks4://92.86.92.126:42740 | Romania | otp=no | register=UNKNOWN | redeem=not-reached (QY04DE) | exit=0
+w4 | socks4://36.37.244.41:5678 | Cambodia | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+w4 | socks4://103.167.40.54:1080 | Bangladesh | otp=no | register=UNKNOWN | redeem=not-reached (QY04DE) | exit=0
+w4 | socks4://129.205.244.185:5678 | Botswana | otp=no | register=UNKNOWN | redeem=not-reached (QY04DE) | exit=0
+w4 | socks4://201.184.239.75:5678 | Colombia | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+# WORKER w4 DONE
+w5 | socks4://93.183.175.6:5678 | Bulgaria | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+w5 | socks4://45.70.188.10:4153 | Brazil | otp=no | register=UNKNOWN | redeem=not-reached (QY04DE) | exit=0
+w5 | socks4://177.66.43.189:4145 | Brazil | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+w5 | socks4://103.154.113.245:4153 | Indonesia | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+w5 | http://45.155.226.177:3128 | Hong Kong | otp=yes | register=403 | redeem=not-reached (QY04DE) | verdict-marker
+# WORKER w5 DONE
